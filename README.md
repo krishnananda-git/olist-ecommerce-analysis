@@ -45,8 +45,8 @@ Where is revenue coming from, which customers are most valuable, and why did gro
 
 | File | Description |
 |---|---|
-| `01_revenue_analysis.sql` | SQL queries |
-| `02_python_analysis.ipynb` | Cleaning, RFM, chi-square test |
+| `Olist_mysqi_analysis.sql` | SQL queries |
+| `olist_python_analysis.ipynb` | Cleaning, RFM, chi-square test |
 | `rfm_validation.xlsx` | Excel PivotTable validation |
 | `olist_dashboard.pbix` | Power BI dashboard |
 | `delivery_by_state_geo.csv` | Data behind the Tableau map |
